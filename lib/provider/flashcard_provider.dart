@@ -15,7 +15,6 @@ class FlashcardProvider with ChangeNotifier {
     notifyListeners();
   }
 
-
   void updateFlashcard(String id, String question, String answer) {
     final index = _flashcards.indexWhere((card) => card.id == id);
     if (index >= 0) {
