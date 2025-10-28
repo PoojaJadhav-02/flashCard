@@ -9,3 +9,4 @@ class Flashcard {
     required this.answer,
   });
 }
+
